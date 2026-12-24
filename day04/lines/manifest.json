@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ar-a1-day04-s01",
+   "en": "مَرْحَبًا، مَاذَا تُرِيدُ أَنْ تَشْرَبَ؟",
+   "ar": "Hello, what would you like to drink?",
+   "bytes": 22509
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ar-a1-day04-s02",
+   "en": "أُرِيدُ فِنْجَانَ قَهْوَةٍ، مِنْ فَضْلِكَ.",
+   "ar": "I would like a cup of coffee, please.",
+   "bytes": 25965
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ar-a1-day04-s03",
+   "en": "هَلْ عِنْدَكُمْ شَايٌ بِالنَّعْنَعِ؟",
+   "ar": "Do you have mint tea?",
+   "bytes": 19629
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ar-a1-day04-s04",
+   "en": "نَعَمْ، وَلَدَيْنَا أَيْضًا عَصِيرُ بُرْتُقَالٍ.",
+   "ar": "Yes, and we also have orange juice.",
+   "bytes": 30189
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ar-a1-day04-s05",
+   "en": "كَمْ ثَمَنُ فِنْجَانِ القَهْوَةِ؟",
+   "ar": "How much is a cup of coffee?",
+   "bytes": 19629
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ar-a1-day04-s06",
+   "en": "الثَّمَنُ خَمْسَةَ عَشَرَ جُنَيْهًا.",
+   "ar": "The price is fifteen pounds.",
+   "bytes": 22509
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ar-a1-day04-s07",
+   "en": "أَعْطِنِي كُوبَ مَاءٍ بَارِدٍ.",
+   "ar": "Give me a glass of cold water.",
+   "bytes": 19821
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ar-a1-day04-s08",
+   "en": "الحِسَابُ، مِنْ فَضْلِكَ.",
+   "ar": "The bill, please.",
+   "bytes": 17901
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ar-a1-day04-s09",
+   "en": "هَلْ تَقْبَلُونَ البِطَاقَةَ؟",
+   "ar": "Do you accept cards?",
+   "bytes": 16365
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ar-a1-day04-s10",
+   "en": "شُكْرًا، المَقْهَى هَادِئٌ وَنَظِيفٌ.",
+   "ar": "Thank you, the cafe is quiet and clean.",
+   "bytes": 28461
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ar-a1-day05-s01",
+   "en": "عَفْوًا، أَيْنَ المَحَطَّةُ؟",
+   "ar": "Excuse me, where is the station?",
+   "bytes": 21165
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ar-a1-day05-s02",
+   "en": "اِمْشِ مُبَاشَرَةً ثُمَّ اتَّجِهْ إِلَى اليَمِينِ.",
+   "ar": "Walk straight, then turn right.",
+   "bytes": 29805
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ar-a1-day05-s03",
+   "en": "هَلْ هُوَ بَعِيدٌ مِنْ هُنَا؟",
+   "ar": "Is it far from here?",
+   "bytes": 15789
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ar-a1-day05-s04",
+   "en": "لَا، هُوَ قَرِيبٌ، خَمْسُ دَقَائِقَ فَقَطْ.",
+   "ar": "No, it is close, only five minutes.",
+   "bytes": 30381
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ar-a1-day05-s05",
+   "en": "أَيْنَ أَجِدُ سَيَّارَةَ أُجْرَةٍ؟",
+   "ar": "Where can I find a taxi?",
+   "bytes": 18669
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ar-a1-day05-s06",
+   "en": "السُّوقُ أَمَامَ المَسْجِدِ.",
+   "ar": "The market is in front of the mosque.",
+   "bytes": 19245
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ar-a1-day05-s07",
+   "en": "البَنْكُ عَلَى اليَسَارِ.",
+   "ar": "The bank is on the left.",
+   "bytes": 14829
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ar-a1-day05-s08",
+   "en": "هَلْ تَعْرِفُ طَرِيقًا آخَرَ؟",
+   "ar": "Do you know another way?",
+   "bytes": 19629
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ar-a1-day05-s09",
+   "en": "أَنَا تَائِهٌ، سَاعِدْنِي مِنْ فَضْلِكَ.",
+   "ar": "I am lost, please help me.",
+   "bytes": 22509
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ar-a1-day05-s10",
+   "en": "شُكْرًا جَزِيلًا عَلَى المُسَاعَدَةِ.",
+   "ar": "Thank you very much for the help.",
+   "bytes": 19245
+  }
+ ]
+}

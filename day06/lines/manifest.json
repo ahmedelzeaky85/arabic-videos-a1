@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-a1-day06-s01",
+   "en": "هَذَا بَيْتِي، وَهُوَ صَغِيرٌ وَلَكِنَّهُ جَمِيلٌ.",
+   "ar": "This is my house; it is small but beautiful.",
+   "bytes": 34605
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-a1-day06-s02",
+   "en": "أَسْكُنُ مَعَ أُسْرَتِي.",
+   "ar": "I live with my family.",
+   "bytes": 16749
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-a1-day06-s03",
+   "en": "لِي أَبٌ وَأُمٌّ وَأُخْتٌ.",
+   "ar": "I have a father, a mother and a sister.",
+   "bytes": 22701
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-a1-day06-s04",
+   "en": "غُرْفَةُ الجُلُوسِ كَبِيرَةٌ وَنَافِذَتُهَا مُطِلَّةٌ عَلَى الحَدِيقَةِ.",
+   "ar": "The living room is large and its window overlooks the garden.",
+   "bytes": 48621
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-a1-day06-s05",
+   "en": "أَيْنَ المَطْبَخُ؟",
+   "ar": "Where is the kitchen?",
+   "bytes": 12909
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-a1-day06-s06",
+   "en": "المَطْبَخُ بِجَانِبِ غُرْفَةِ النَّوْمِ.",
+   "ar": "The kitchen is next to the bedroom.",
+   "bytes": 25389
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-a1-day06-s07",
+   "en": "هَلْ لَدَيْكَ غُرْفَةٌ لِلضُّيُوفِ؟",
+   "ar": "Do you have a guest room?",
+   "bytes": 19245
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-a1-day06-s08",
+   "en": "أُخْتِي تَسْكُنُ فِي الطَّابِقِ الثَّانِي.",
+   "ar": "My sister lives on the second floor.",
+   "bytes": 21165
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-a1-day06-s09",
+   "en": "بَيْتُنَا قَرِيبٌ مِنَ المَدْرَسَةِ.",
+   "ar": "Our house is close to the school.",
+   "bytes": 24429
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-a1-day06-s10",
+   "en": "أُحِبُّ بَيْتِي كَثِيرًا.",
+   "ar": "I love my house very much.",
+   "bytes": 19245
+  }
+ ]
+}

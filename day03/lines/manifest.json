@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ar-a1-day03-s01",
+   "en": "أَوَّلُ أَيَّامِ الأُسْبُوعِ هُوَ السَّبْتُ.",
+   "ar": "The first day of the week is Saturday.",
+   "bytes": 27885
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ar-a1-day03-s02",
+   "en": "أَذْهَبُ إِلَى العَمَلِ يَوْمَ الأَحَدِ.",
+   "ar": "I go to work on Sunday.",
+   "bytes": 24429
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ar-a1-day03-s03",
+   "en": "مَاذَا تَفْعَلُ يَوْمَ الجُمُعَةِ؟",
+   "ar": "What do you do on Friday?",
+   "bytes": 18285
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ar-a1-day03-s04",
+   "en": "غَدًا يَوْمٌ جَدِيدٌ.",
+   "ar": "Tomorrow is a new day.",
+   "bytes": 20205
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ar-a1-day03-s05",
+   "en": "أَمْسِ كَانَ يَوْمَ خَمِيسٍ.",
+   "ar": "Yesterday was Thursday.",
+   "bytes": 21741
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ar-a1-day03-s06",
+   "en": "الأُسْبُوعُ سَبْعَةُ أَيَّامٍ.",
+   "ar": "The week has seven days.",
+   "bytes": 22125
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ar-a1-day03-s07",
+   "en": "نَلْتَقِي يَوْمَ الِاثْنَيْنِ.",
+   "ar": "We meet on Monday.",
+   "bytes": 18285
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ar-a1-day03-s08",
+   "en": "هَذَا الأُسْبُوعُ مُزْدَحِمٌ جِدًّا.",
+   "ar": "This week is very busy.",
+   "bytes": 24045
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ar-a1-day03-s09",
+   "en": "أَحْتَاجُ إِلَى يَوْمٍ آخَرَ.",
+   "ar": "I need one more day.",
+   "bytes": 18285
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ar-a1-day03-s10",
+   "en": "هَلْ عِنْدَكَ وَقْتٌ غَدًا؟",
+   "ar": "Do you have time tomorrow?",
+   "bytes": 17709
+  }
+ ]
+}
