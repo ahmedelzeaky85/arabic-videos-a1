@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ar-a1-day18-s01",
+   "en": "المَتْرُو أَسْرَعُ مِنَ السَّيَّارَةِ.",
+   "ar": "The metro is faster than the car.",
+   "bytes": 24429
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ar-a1-day18-s02",
+   "en": "أَذْهَبُ إِلَى العَمَلِ بِالأُتُوبِيسِ.",
+   "ar": "I go to work by bus.",
+   "bytes": 21741
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ar-a1-day18-s03",
+   "en": "أَيْنَ أَقْرَبُ مَحَطَّةٍ لِلْمَتْرُو؟",
+   "ar": "Where is the nearest metro station?",
+   "bytes": 22125
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ar-a1-day18-s04",
+   "en": "التَّذْكِرَةُ بِعَشَرَةِ جُنَيْهَاتٍ.",
+   "ar": "The ticket is ten pounds.",
+   "bytes": 22125
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ar-a1-day18-s05",
+   "en": "القِطَارُ يُغَادِرُ فِي السَّابِعَةِ تَمَامًا.",
+   "ar": "The train leaves at seven sharp.",
+   "bytes": 26349
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ar-a1-day18-s06",
+   "en": "الطَّرِيقُ مُزْدَحِمٌ فِي الصَّبَاحِ.",
+   "ar": "The road is crowded in the morning.",
+   "bytes": 22701
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ar-a1-day18-s07",
+   "en": "هَلْ هَذَا الأُتُوبِيسُ يَذْهَبُ إِلَى المَيْدَانِ؟",
+   "ar": "Does this bus go to the square?",
+   "bytes": 25005
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ar-a1-day18-s08",
+   "en": "أَنْزِلُ فِي المَحَطَّةِ القَادِمَةِ.",
+   "ar": "I get off at the next stop.",
+   "bytes": 20205
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ar-a1-day18-s09",
+   "en": "المَدِينَةُ كَبِيرَةٌ وَلَكِنَّهَا جَمِيلَةٌ.",
+   "ar": "The city is big but beautiful.",
+   "bytes": 30765
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ar-a1-day18-s10",
+   "en": "أُحِبُّ السَّيْرَ عَلَى القَدَمِ فِي المَسَاءِ.",
+   "ar": "I like walking in the evening.",
+   "bytes": 25389
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ar-a1-day13-s01",
+   "en": "أَشْعُرُ بِصُدَاعٍ شَدِيدٍ.",
+   "ar": "I have a bad headache.",
+   "bytes": 19629
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ar-a1-day13-s02",
+   "en": "هَلْ عِنْدَكَ حَرَارَةٌ؟",
+   "ar": "Do you have a fever?",
+   "bytes": 17709
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ar-a1-day13-s03",
+   "en": "أَلَمٌ فِي البَطْنِ مُنْذُ يَوْمَيْنِ.",
+   "ar": "Pain in the stomach for two days.",
+   "bytes": 23469
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ar-a1-day13-s04",
+   "en": "أَحْتَاجُ إِلَى مُوَاعَدَةٍ عِنْدَ الطَّبِيبِ.",
+   "ar": "I need an appointment with the doctor.",
+   "bytes": 22701
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ar-a1-day13-s05",
+   "en": "خُذْ هَذَا الدَّوَاءَ ثَلَاثَ مَرَّاتٍ يَوْمِيًّا.",
+   "ar": "Take this medicine three times a day.",
+   "bytes": 31341
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ar-a1-day13-s06",
+   "en": "هَلْ أَنْتَ مُدَخِّنٌ؟",
+   "ar": "Do you smoke?",
+   "bytes": 13101
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ar-a1-day13-s07",
+   "en": "أَنَامُ سِتَّ سَاعَاتٍ فَقَطْ.",
+   "ar": "I sleep only six hours.",
+   "bytes": 20589
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ar-a1-day13-s08",
+   "en": "لَا تَشْرَبْ قَهْوَةً فِي المَسَاءِ.",
+   "ar": "Do not drink coffee in the evening.",
+   "bytes": 20781
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ar-a1-day13-s09",
+   "en": "سَأَحْتَاجُ إِلَى تَحْلِيلِ دَمٍ.",
+   "ar": "I will need a blood test.",
+   "bytes": 19245
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ar-a1-day13-s10",
+   "en": "شُكْرًا يَا دُكْتُور، أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا.",
+   "ar": "Thank you doctor, I wish you a good day.",
+   "bytes": 27501
+  }
+ ]
+}

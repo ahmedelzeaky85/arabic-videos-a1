@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ar-a1-day16-s01",
+   "en": "الجَوُّ حَارٌّ اليَوْمَ.",
+   "ar": "The weather is hot today.",
+   "bytes": 18861
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ar-a1-day16-s02",
+   "en": "غَدًا سَيَكُونُ الجَوُّ أَبْرَدَ.",
+   "ar": "Tomorrow the weather will be cooler.",
+   "bytes": 23469
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ar-a1-day16-s03",
+   "en": "فِي الشِّتَاءِ تُمْطِرُ كَثِيرًا.",
+   "ar": "In winter it rains a lot.",
+   "bytes": 24045
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ar-a1-day16-s04",
+   "en": "الصَّيْفُ طَوِيلٌ فِي بِلَادِي.",
+   "ar": "Summer is long in my country.",
+   "bytes": 22701
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ar-a1-day16-s05",
+   "en": "هَلِ الرِّيحُ قَوِيَّةٌ اليَوْمَ؟",
+   "ar": "Is the wind strong today?",
+   "bytes": 18669
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ar-a1-day16-s06",
+   "en": "أُحِبُّ الرَّبِيعَ لِأَنَّ الجَوَّ لَطِيفٌ.",
+   "ar": "I like spring because the weather is pleasant.",
+   "bytes": 30765
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ar-a1-day16-s07",
+   "en": "فِي الخَرِيفِ تَسْقُطُ الأَوْرَاقُ.",
+   "ar": "In autumn the leaves fall.",
+   "bytes": 23085
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ar-a1-day16-s08",
+   "en": "البَارِحَةَ كَانَ الجَوُّ جَمِيلًا.",
+   "ar": "Yesterday the weather was beautiful.",
+   "bytes": 23469
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ar-a1-day16-s09",
+   "en": "أَحْمِلُ مِظَلَّةً عِنْدَمَا تُمْطِرُ.",
+   "ar": "I carry an umbrella when it rains.",
+   "bytes": 21549
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ar-a1-day16-s10",
+   "en": "الطَّقْسُ غَيْرُ مُسْتَقِرٍّ هَذَا الأُسْبُوعَ.",
+   "ar": "The weather is unsettled this week.",
+   "bytes": 26349
+  }
+ ]
+}

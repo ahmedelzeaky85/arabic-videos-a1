@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ar-a1-day14-s01",
+   "en": "كَمِ السَّاعَةُ الآنَ؟",
+   "ar": "What time is it now?",
+   "bytes": 13869
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ar-a1-day14-s02",
+   "en": "السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ.",
+   "ar": "It is half past three.",
+   "bytes": 20205
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ar-a1-day14-s03",
+   "en": "عِنْدِي مُوَاعَدَةٌ فِي الخَامِسَةِ.",
+   "ar": "I have an appointment at five.",
+   "bytes": 20589
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ar-a1-day14-s04",
+   "en": "هَلْ نَلْتَقِي بَعْدَ الظُّهْرِ؟",
+   "ar": "Shall we meet after noon?",
+   "bytes": 15405
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ar-a1-day14-s05",
+   "en": "أَتَأَخَّرُ عَشْرَ دَقَائِقَ.",
+   "ar": "I will be ten minutes late.",
+   "bytes": 18669
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ar-a1-day14-s06",
+   "en": "المَوْعِدُ يَوْمَ الأَرْبِعَاءِ صَبَاحًا.",
+   "ar": "The appointment is on Wednesday morning.",
+   "bytes": 23469
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ar-a1-day14-s07",
+   "en": "هَلْ عِنْدَكَ وَقْتٌ الآنَ؟",
+   "ar": "Do you have time now?",
+   "bytes": 18285
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ar-a1-day14-s08",
+   "en": "أَحْتَاجُ إِلَى سَاعَةٍ أُخْرَى.",
+   "ar": "I need one more hour.",
+   "bytes": 20589
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ar-a1-day14-s09",
+   "en": "نَبْدَأُ فِي الوَقْتِ المُحَدَّدِ.",
+   "ar": "We start at the agreed time.",
+   "bytes": 20205
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ar-a1-day14-s10",
+   "en": "أَرَاكَ بَعْدَ نِصْفِ سَاعَةٍ.",
+   "ar": "I will see you in half an hour.",
+   "bytes": 17325
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ar-a1-day15-s01",
+   "en": "مَا رَقْمُ هَاتِفِكَ؟",
+   "ar": "What is your phone number?",
+   "bytes": 15021
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ar-a1-day15-s02",
+   "en": "سَأُرْسِلُ لَكَ رِسَالَةً بَعْدَ قَلِيلٍ.",
+   "ar": "I will send you a message shortly.",
+   "bytes": 25005
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ar-a1-day15-s03",
+   "en": "الهَاتِفُ لَا يَعْمَلُ، البَطَّارِيَّةُ فَارِغَةٌ.",
+   "ar": "The phone does not work; the battery is empty.",
+   "bytes": 30381
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ar-a1-day15-s04",
+   "en": "هَلْ تَسْمَعُنِي الآنَ؟",
+   "ar": "Can you hear me now?",
+   "bytes": 15981
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ar-a1-day15-s05",
+   "en": "اتَّصِلْ بِي غَدًا صَبَاحًا.",
+   "ar": "Call me tomorrow morning.",
+   "bytes": 21165
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ar-a1-day15-s06",
+   "en": "أَرْسَلْتُ لَكَ صُورَةً عَلَى الوَاتْسَابِ.",
+   "ar": "I sent you a picture on WhatsApp.",
+   "bytes": 22125
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ar-a1-day15-s07",
+   "en": "لَمْ أَرَ رِسَالَتَكَ، آسِفٌ.",
+   "ar": "I did not see your message, sorry.",
+   "bytes": 21741
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ar-a1-day15-s08",
+   "en": "الرَّقْمُ غَيْرُ صَحِيحٍ.",
+   "ar": "The number is not correct.",
+   "bytes": 16941
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ar-a1-day15-s09",
+   "en": "سَأُعِيدُ الِاتِّصَالَ بَعْدَ دَقِيقَةٍ.",
+   "ar": "I will call again in a minute.",
+   "bytes": 19629
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ar-a1-day15-s10",
+   "en": "شُكْرًا عَلَى الرِّسَالَةِ، وَصَلَتْ.",
+   "ar": "Thank you for the message, it arrived.",
+   "bytes": 19629
+  }
+ ]
+}

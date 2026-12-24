@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ar-a1-day17-s01",
+   "en": "هَذَا القَمِيصُ أَزْرَقُ وَجَمِيلٌ.",
+   "ar": "This shirt is blue and beautiful.",
+   "bytes": 22701
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ar-a1-day17-s02",
+   "en": "أَحْتَاجُ إِلَى حِذَاءٍ جَدِيدٍ.",
+   "ar": "I need new shoes.",
+   "bytes": 18285
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ar-a1-day17-s03",
+   "en": "المِعْطَفُ كَبِيرٌ عَلَيَّ.",
+   "ar": "The coat is too big for me.",
+   "bytes": 19821
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ar-a1-day17-s04",
+   "en": "هَلْ عِنْدَكَ مَقَاسٌ أَصْغَرُ؟",
+   "ar": "Do you have a smaller size?",
+   "bytes": 18285
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ar-a1-day17-s05",
+   "en": "أَلْبَسُ بَدْلَةً فِي العَمَلِ.",
+   "ar": "I wear a suit at work.",
+   "bytes": 19245
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ar-a1-day17-s06",
+   "en": "المَلَابِسُ القُطْنِيَّةُ مُرِيحَةٌ فِي الصَّيْفِ.",
+   "ar": "Cotton clothes are comfortable in summer.",
+   "bytes": 26925
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ar-a1-day17-s07",
+   "en": "هَذَا اللَّوْنُ لَا يُنَاسِبُنِي.",
+   "ar": "This colour does not suit me.",
+   "bytes": 17901
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ar-a1-day17-s08",
+   "en": "أُحِبُّ الثِّيَابَ البَسِيطَةَ.",
+   "ar": "I like simple clothes.",
+   "bytes": 18285
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ar-a1-day17-s09",
+   "en": "كَمْ ثَمَنُ هَذَا الحِزَامِ؟",
+   "ar": "How much is this belt?",
+   "bytes": 15981
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ar-a1-day17-s10",
+   "en": "سَآخُذُ هَذَا، شُكْرًا.",
+   "ar": "I will take this, thank you.",
+   "bytes": 21165
+  }
+ ]
+}
