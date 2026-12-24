@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ar-a1-day22-s01",
+   "en": "أَيْنَ أَقْرَبُ بَنْكٍ؟",
+   "ar": "Where is the nearest bank?",
+   "bytes": 15021
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ar-a1-day22-s02",
+   "en": "أُرِيدُ أَنْ أُغَيِّرَ عُمْلَةً.",
+   "ar": "I want to change currency.",
+   "bytes": 22701
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ar-a1-day22-s03",
+   "en": "مَا هُوَ سِعْرُ الصَّرْفِ اليَوْمَ؟",
+   "ar": "What is the exchange rate today?",
+   "bytes": 16749
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ar-a1-day22-s04",
+   "en": "أُرِيدُ أَنْ أَفْتَحَ حِسَابًا.",
+   "ar": "I want to open an account.",
+   "bytes": 18285
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ar-a1-day22-s05",
+   "en": "رَاتِبِي يَصِلُ فِي أَوَّلِ الشَّهْرِ.",
+   "ar": "My salary arrives at the start of the month.",
+   "bytes": 24045
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ar-a1-day22-s06",
+   "en": "كَيْفَ أَدْفَعُ بِالبِطَاقَةِ؟",
+   "ar": "How do I pay by card?",
+   "bytes": 17901
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ar-a1-day22-s07",
+   "en": "المَاكِينَةُ لَا تَقْبَلُ هَذِهِ البِطَاقَةَ.",
+   "ar": "The machine does not accept this card.",
+   "bytes": 27309
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ar-a1-day22-s08",
+   "en": "أَحْتَاجُ إِلَى كَشْفِ الحِسَابِ.",
+   "ar": "I need a statement of the account.",
+   "bytes": 20781
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ar-a1-day22-s09",
+   "en": "الفُلُوسُ لَيْسَتْ كَثِيرَةً هَذَا الشَّهْرَ.",
+   "ar": "Money is not plentiful this month.",
+   "bytes": 24045
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ar-a1-day22-s10",
+   "en": "شُكْرًا، هَذَا كُلُّ شَيْءٍ.",
+   "ar": "Thank you, that is everything.",
+   "bytes": 16941
+  }
+ ]
+}

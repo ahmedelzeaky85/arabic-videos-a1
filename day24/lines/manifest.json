@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 24,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ar-a1-day24-s01",
+   "en": "أَبْحَثُ عَنْ شَقَّةٍ قَرِيبَةٍ مِنَ العَمَلِ.",
+   "ar": "I am looking for an apartment close to work.",
+   "bytes": 24621
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ar-a1-day24-s02",
+   "en": "كَمِ الإِيجَارُ الشَّهْرِيُّ؟",
+   "ar": "How much is the monthly rent?",
+   "bytes": 15021
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ar-a1-day24-s03",
+   "en": "الشَّقَّةُ فِي الطَّابِقِ الأَوَّلِ.",
+   "ar": "The apartment is on the first floor.",
+   "bytes": 21549
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ar-a1-day24-s04",
+   "en": "هَلْ فِيهَا مَاءٌ وَكَهْرَبَاءُ؟",
+   "ar": "Does it have water and electricity?",
+   "bytes": 19245
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ar-a1-day24-s05",
+   "en": "العَقْدُ لِسَنَةٍ وَاحِدَةٍ.",
+   "ar": "The contract is for one year.",
+   "bytes": 19821
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ar-a1-day24-s06",
+   "en": "أَحْتَاجُ إِلَى مُقَدِّمٍ أَقَلَّ.",
+   "ar": "I need a lower deposit.",
+   "bytes": 20205
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ar-a1-day24-s07",
+   "en": "الغُرْفَةُ وَاسِعَةٌ وَفِيهَا نَافِذَةٌ كَبِيرَةٌ.",
+   "ar": "The room is spacious and has a large window.",
+   "bytes": 38061
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ar-a1-day24-s08",
+   "en": "الجِيرَانُ هَادِئُونَ.",
+   "ar": "The neighbours are quiet.",
+   "bytes": 18285
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ar-a1-day24-s09",
+   "en": "سَأُفَكِّرُ فِي الأَمْرِ وَأُجِيبُكَ غَدًا.",
+   "ar": "I will think about it and answer you tomorrow.",
+   "bytes": 26925
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ar-a1-day24-s10",
+   "en": "شُكْرًا، الشَّقَّةُ تُعْجِبُنِي.",
+   "ar": "Thank you, I like the apartment.",
+   "bytes": 20205
+  }
+ ]
+}

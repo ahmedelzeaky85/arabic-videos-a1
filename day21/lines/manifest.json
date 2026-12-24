@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ar-a1-day21-s01",
+   "en": "أُحَضِّرُ لِلِامْتِحَانِ كُلَّ مَسَاءٍ.",
+   "ar": "I prepare for the exam every evening.",
+   "bytes": 25581
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ar-a1-day21-s02",
+   "en": "عِنْدِي خَمْسَةُ دُرُوسٍ اليَوْمَ.",
+   "ar": "I have five lessons today.",
+   "bytes": 19245
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ar-a1-day21-s03",
+   "en": "هَلْ فَهِمْتَ السُّؤَالَ؟",
+   "ar": "Did you understand the question?",
+   "bytes": 15981
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ar-a1-day21-s04",
+   "en": "أُعِيدُ الجُمْلَةَ مَرَّةً أُخْرَى.",
+   "ar": "I repeat the sentence once more.",
+   "bytes": 19629
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ar-a1-day21-s05",
+   "en": "الكِتَابُ مُفِيدٌ وَلَكِنَّهُ صَعْبٌ.",
+   "ar": "The book is useful but difficult.",
+   "bytes": 28269
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ar-a1-day21-s06",
+   "en": "أَكْتُبُ الكَلِمَاتَ الجَدِيدَةَ فِي دَفْتَرٍ.",
+   "ar": "I write the new words in a notebook.",
+   "bytes": 23469
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ar-a1-day21-s07",
+   "en": "الِامْتِحَانُ سَهْلٌ إِذَا دَرَسْتَ جَيِّدًا.",
+   "ar": "The exam is easy if you study well.",
+   "bytes": 32301
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ar-a1-day21-s08",
+   "en": "أَخْطَأْتُ فِي سُؤَالٍ وَاحِدٍ فَقَطْ.",
+   "ar": "I made a mistake in only one question.",
+   "bytes": 24429
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ar-a1-day21-s09",
+   "en": "النَّتِيجَةُ سَتَظْهَرُ غَدًا.",
+   "ar": "The result will appear tomorrow.",
+   "bytes": 20781
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ar-a1-day21-s10",
+   "en": "نَجَحْتُ، الحَمْدُ لِلَّهِ.",
+   "ar": "I passed, praise be to God.",
+   "bytes": 23661
+  }
+ ]
+}

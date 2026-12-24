@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ar-a1-day23-s01",
+   "en": "الإِنْتَرْنِتُ سَرِيعٌ فِي هَذَا المَكَانِ.",
+   "ar": "The internet is fast in this place.",
+   "bytes": 25389
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ar-a1-day23-s02",
+   "en": "كَلِمَةُ المُرُورِ غَيْرُ صَحِيحَةٍ.",
+   "ar": "The password is not correct.",
+   "bytes": 22701
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ar-a1-day23-s03",
+   "en": "أَحْتَاجُ إِلَى شَاحِنٍ لِهَاتِفِي.",
+   "ar": "I need a charger for my phone.",
+   "bytes": 19629
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ar-a1-day23-s04",
+   "en": "هَلْ عِنْدَكَ وَايْ فَاي؟",
+   "ar": "Do you have Wi-Fi?",
+   "bytes": 14829
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ar-a1-day23-s05",
+   "en": "أُشَاهِدُ الدُّرُوسَ عَلَى الحَاسُوبِ.",
+   "ar": "I watch the lessons on the computer.",
+   "bytes": 22509
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ar-a1-day23-s06",
+   "en": "التَّطْبِيقُ لَا يَعْمَلُ بَعْدَ التَّحْدِيثِ.",
+   "ar": "The app does not work after the update.",
+   "bytes": 22701
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ar-a1-day23-s07",
+   "en": "أَبْحَثُ عَنِ الكَلِمَةِ فِي القَامُوسِ.",
+   "ar": "I look up the word in the dictionary.",
+   "bytes": 25389
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ar-a1-day23-s08",
+   "en": "أَرْسِلْ لِي المِلَفَّ بِالبَرِيدِ.",
+   "ar": "Send me the file by email.",
+   "bytes": 18861
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ar-a1-day23-s09",
+   "en": "الشَّاشَةُ صَغِيرَةٌ جِدًّا.",
+   "ar": "The screen is very small.",
+   "bytes": 20589
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ar-a1-day23-s10",
+   "en": "أُغْلِقُ الحَاسُوبَ وَأَذْهَبُ إِلَى النَّوْمِ.",
+   "ar": "I close the computer and go to sleep.",
+   "bytes": 29421
+  }
+ ]
+}

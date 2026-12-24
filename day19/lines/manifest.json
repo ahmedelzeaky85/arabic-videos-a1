@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ar-a1-day19-s01",
+   "en": "هَذَا صَدِيقِي مُحَمَّد، هُوَ مِنْ تُونِسَ.",
+   "ar": "This is my friend Mohamed; he is from Tunisia.",
+   "bytes": 25965
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ar-a1-day19-s02",
+   "en": "تَعَرَّفْنَا فِي الجَامِعَةِ.",
+   "ar": "We met at the university.",
+   "bytes": 15789
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ar-a1-day19-s03",
+   "en": "نَتَحَدَّثُ كُلَّ يَوْمٍ تَقْرِيبًا.",
+   "ar": "We talk almost every day.",
+   "bytes": 23661
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ar-a1-day19-s04",
+   "en": "هَلْ تُحِبُّ أَنْ تَأْتِيَ إِلَى العَشَاءِ؟",
+   "ar": "Would you like to come to dinner?",
+   "bytes": 19629
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ar-a1-day19-s05",
+   "en": "شُكْرًا عَلَى الدَّعْوَةِ، سَأَحْضُرُ.",
+   "ar": "Thank you for the invitation, I will come.",
+   "bytes": 22125
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ar-a1-day19-s06",
+   "en": "أَعْتَذِرُ، لَا أَسْتَطِيعُ الحُضُورَ اليَوْمَ.",
+   "ar": "I am sorry, I cannot come today.",
+   "bytes": 28269
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ar-a1-day19-s07",
+   "en": "نَلْتَقِي عِنْدَ بَابِ المَطْعَمِ.",
+   "ar": "We meet at the restaurant door.",
+   "bytes": 19245
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ar-a1-day19-s08",
+   "en": "أَحْضِرْ مَعَكَ صَدِيقَكَ إِذَا أَرَدْتَ.",
+   "ar": "Bring your friend with you if you like.",
+   "bytes": 24429
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ar-a1-day19-s09",
+   "en": "كَانَتْ أُمْسِيَّةً جَمِيلَةً، شُكْرًا لَكُمْ.",
+   "ar": "It was a lovely evening, thank you all.",
+   "bytes": 35565
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ar-a1-day19-s10",
+   "en": "نَتَكَلَّمُ غَدًا عَنِ المَوْضُوعِ.",
+   "ar": "We will talk about the matter tomorrow.",
+   "bytes": 21165
+  }
+ ]
+}
