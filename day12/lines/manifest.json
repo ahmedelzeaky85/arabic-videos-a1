@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ar-a1-day12-s01",
+   "en": "عِنْدِي حَجْزٌ بِاسْمِ أَحْمَد.",
+   "ar": "I have a reservation in the name of Ahmed.",
+   "bytes": 20205
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ar-a1-day12-s02",
+   "en": "الغُرْفَةُ فِي الطَّابِقِ الثَّالِثِ.",
+   "ar": "The room is on the third floor.",
+   "bytes": 22509
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ar-a1-day12-s03",
+   "en": "هَلِ الفُطُورُ مَعَ الغُرْفَةِ؟",
+   "ar": "Is breakfast included with the room?",
+   "bytes": 15021
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ar-a1-day12-s04",
+   "en": "كَمِ الإِيجَارُ لِلَّيْلَةِ الوَاحِدَةِ؟",
+   "ar": "How much is the rent per night?",
+   "bytes": 19245
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ar-a1-day12-s05",
+   "en": "المِفْتَاحُ لَا يَعْمَلُ، مِنْ فَضْلِكَ.",
+   "ar": "The key does not work, please.",
+   "bytes": 22509
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ar-a1-day12-s06",
+   "en": "هَلْ عِنْدَكُمْ غُرْفَةٌ هَادِئَةٌ؟",
+   "ar": "Do you have a quiet room?",
+   "bytes": 21549
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ar-a1-day12-s07",
+   "en": "أَحْتَاجُ إِلَى مِنْشَفَةٍ نَظِيفَةٍ.",
+   "ar": "I need a clean towel.",
+   "bytes": 21549
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ar-a1-day12-s08",
+   "en": "مَتَى يَبْدَأُ الفُطُورُ؟",
+   "ar": "When does breakfast start?",
+   "bytes": 16749
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ar-a1-day12-s09",
+   "en": "أُغَادِرُ الغُرْفَةَ صَبَاحَ الغَدِ.",
+   "ar": "I am leaving the room tomorrow morning.",
+   "bytes": 24429
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ar-a1-day12-s10",
+   "en": "شُكْرًا عَلَى حُسْنِ الِاسْتِقْبَالِ.",
+   "ar": "Thank you for the warm welcome.",
+   "bytes": 20205
+  }
+ ]
+}

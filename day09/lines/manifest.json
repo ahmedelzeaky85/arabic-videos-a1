@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-a1-day09-s01",
+   "en": "أَعْمَلُ فِي شَرِكَةٍ صَغِيرَةٍ.",
+   "ar": "I work in a small company.",
+   "bytes": 20205
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-a1-day09-s02",
+   "en": "مَاذَا تَدْرُسُ فِي الجَامِعَةِ؟",
+   "ar": "What do you study at the university?",
+   "bytes": 18285
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-a1-day09-s03",
+   "en": "أَدْرُسُ اللُّغَةَ العَرَبِيَّةَ كُلَّ يَوْمٍ.",
+   "ar": "I study Arabic every day.",
+   "bytes": 26925
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-a1-day09-s04",
+   "en": "أَبْدَأُ العَمَلَ فِي الثَّامِنَةِ صَبَاحًا.",
+   "ar": "I start work at eight in the morning.",
+   "bytes": 22701
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-a1-day09-s05",
+   "en": "لَدَيَّ اجْتِمَاعٌ بَعْدَ قَلِيلٍ.",
+   "ar": "I have a meeting shortly.",
+   "bytes": 17901
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-a1-day09-s06",
+   "en": "هَلْ تَعْمَلُ فِي عُطْلَةِ نِهَايَةِ الأُسْبُوعِ؟",
+   "ar": "Do you work at the weekend?",
+   "bytes": 23085
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-a1-day09-s07",
+   "en": "أُحِبُّ عَمَلِي لِأَنَّهُ مُفِيدٌ.",
+   "ar": "I like my work because it is useful.",
+   "bytes": 25005
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-a1-day09-s08",
+   "en": "أَحْتَاجُ إِلَى قَلَمٍ وَوَرَقَةٍ.",
+   "ar": "I need a pen and a piece of paper.",
+   "bytes": 21165
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-a1-day09-s09",
+   "en": "الِامْتِحَانُ يَوْمَ الخَمِيسِ القَادِمِ.",
+   "ar": "The exam is next Thursday.",
+   "bytes": 22509
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-a1-day09-s10",
+   "en": "أَتَعَلَّمُ بِبُطْءٍ وَلَكِنْ بِثَبَاتٍ.",
+   "ar": "I learn slowly but steadily.",
+   "bytes": 28461
+  }
+ ]
+}

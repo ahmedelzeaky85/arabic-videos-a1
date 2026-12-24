@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-a1-day08-s01",
+   "en": "كَمْ سِعْرُ هَذَا القَمِيصِ؟",
+   "ar": "How much is this shirt?",
+   "bytes": 17325
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-a1-day08-s02",
+   "en": "السِّعْرُ مِئَةُ جُنَيْهٍ، وَهُوَ غَالٍ قَلِيلًا.",
+   "ar": "The price is one hundred pounds, and it is a little expensive.",
+   "bytes": 27309
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-a1-day08-s03",
+   "en": "هَلْ عِنْدَكَ شَيْءٌ أَرْخَصُ؟",
+   "ar": "Do you have something cheaper?",
+   "bytes": 17325
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-a1-day08-s04",
+   "en": "أُرِيدُ كِيلُو مِنَ التُّفَّاحِ.",
+   "ar": "I want a kilo of apples.",
+   "bytes": 18285
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-a1-day08-s05",
+   "en": "أَعْطِنِي نِصْفَ كِيلُو مِنَ الجُبْنِ.",
+   "ar": "Give me half a kilo of cheese.",
+   "bytes": 19245
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-a1-day08-s06",
+   "en": "هَذَا كَثِيرٌ جِدًّا، شُكْرًا.",
+   "ar": "That is too much, thank you.",
+   "bytes": 22125
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-a1-day08-s07",
+   "en": "هَلْ هَذَا آخِرُ سِعْرٍ؟",
+   "ar": "Is this your final price?",
+   "bytes": 16941
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-a1-day08-s08",
+   "en": "آخُذُ اثْنَيْنِ إِذَا كَانَ السِّعْرُ أَقَلَّ.",
+   "ar": "I will take two if the price is lower.",
+   "bytes": 23661
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-a1-day08-s09",
+   "en": "البَقَّالُ مَفْتُوحٌ حَتَّى التَّاسِعَةِ مَسَاءً.",
+   "ar": "The grocer is open until nine in the evening.",
+   "bytes": 27501
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-a1-day08-s10",
+   "en": "شُكْرًا، سَأَعُودُ غَدًا.",
+   "ar": "Thank you, I will come back tomorrow.",
+   "bytes": 20781
+  }
+ ]
+}

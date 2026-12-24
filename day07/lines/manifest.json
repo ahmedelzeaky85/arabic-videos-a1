@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ar-a1-day07-s01",
+   "en": "أَنَا جَائِعٌ قَلِيلًا.",
+   "ar": "I am a little hungry.",
+   "bytes": 17901
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ar-a1-day07-s02",
+   "en": "مَاذَا تُحِبُّ أَنْ تَأْكُلَ؟",
+   "ar": "What would you like to eat?",
+   "bytes": 16749
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ar-a1-day07-s03",
+   "en": "أُحِبُّ الخُبْزَ وَالجُبْنَ وَالزَّيْتُونَ.",
+   "ar": "I like bread, cheese and olives.",
+   "bytes": 28461
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ar-a1-day07-s04",
+   "en": "هَلْ تَشْرَبُ الشَّايَ بِالسُّكَّرِ؟",
+   "ar": "Do you drink tea with sugar?",
+   "bytes": 17709
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ar-a1-day07-s05",
+   "en": "لَا آكُلُ اللَّحْمَ، أَنَا نَبَاتِيٌّ.",
+   "ar": "I do not eat meat; I am vegetarian.",
+   "bytes": 23661
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ar-a1-day07-s06",
+   "en": "الطَّعَامُ لَذِيذٌ وَسَاخِنٌ.",
+   "ar": "The food is delicious and hot.",
+   "bytes": 21741
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ar-a1-day07-s07",
+   "en": "أَحْتَاجُ إِلَى مِلْحٍ وَفِلْفِلٍ.",
+   "ar": "I need salt and pepper.",
+   "bytes": 23661
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ar-a1-day07-s08",
+   "en": "هَلْ عِنْدَكَ مَاءٌ بَارِدٌ؟",
+   "ar": "Do you have cold water?",
+   "bytes": 16941
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ar-a1-day07-s09",
+   "en": "الفَاكِهَةُ طَازَجَةٌ فِي هَذَا السُّوقِ.",
+   "ar": "The fruit is fresh in this market.",
+   "bytes": 26925
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ar-a1-day07-s10",
+   "en": "شُكْرًا، أَنَا شَبْعَانُ.",
+   "ar": "Thank you, I am full.",
+   "bytes": 16941
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "ar-a1-day10-s01",
+   "en": "السَّلَامُ عَلَيْكُمْ، كَيْفَ حَالُكُمْ؟",
+   "ar": "Peace be upon you, how are you all?",
+   "bytes": 20781
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "ar-a1-day10-s02",
+   "en": "أَنَا مِنْ مِصْرَ وَأَسْكُنُ فِي القَاهِرَةِ.",
+   "ar": "I am from Egypt and I live in Cairo.",
+   "bytes": 27885
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "ar-a1-day10-s03",
+   "en": "عِنْدِي ثَلَاثَةُ أَصْدِقَاءٍ فِي هَذَا الحَيِّ.",
+   "ar": "I have three friends in this neighbourhood.",
+   "bytes": 27501
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "ar-a1-day10-s04",
+   "en": "نَلْتَقِي يَوْمَ السَّبْتِ فِي المَقْهَى.",
+   "ar": "We meet on Saturday at the cafe.",
+   "bytes": 23661
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "ar-a1-day10-s05",
+   "en": "أَشْرَبُ شَايًا وَلَا أَشْرَبُ قَهْوَةً.",
+   "ar": "I drink tea and I do not drink coffee.",
+   "bytes": 23085
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "ar-a1-day10-s06",
+   "en": "أَيْنَ المَحَطَّةُ، مِنْ فَضْلِكَ؟",
+   "ar": "Where is the station, please?",
+   "bytes": 15981
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "ar-a1-day10-s07",
+   "en": "اِمْشِ مُبَاشَرَةً ثُمَّ اتَّجِهْ إِلَى اليَسَارِ.",
+   "ar": "Walk straight, then turn left.",
+   "bytes": 27885
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "ar-a1-day10-s08",
+   "en": "بَيْتِي قَرِيبٌ مِنَ السُّوقِ.",
+   "ar": "My house is close to the market.",
+   "bytes": 20205
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "ar-a1-day10-s09",
+   "en": "كَمْ عُمْرُ ابْنِكَ؟",
+   "ar": "How old is your son?",
+   "bytes": 12909
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "ar-a1-day10-s10",
+   "en": "إِلَى اللِّقَاءِ يَوْمَ الِاثْنَيْنِ.",
+   "ar": "See you on Monday.",
+   "bytes": 20781
+  }
+ ]
+}

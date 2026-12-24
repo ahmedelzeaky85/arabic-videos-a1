@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ar-a1-day11-s01",
+   "en": "أَيْنَ مَكْتَبُ الجَوَازَاتِ؟",
+   "ar": "Where is the passport office?",
+   "bytes": 15405
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ar-a1-day11-s02",
+   "en": "جَوَازُ سَفَرِي فِي حَقِيبَتِي.",
+   "ar": "My passport is in my bag.",
+   "bytes": 21165
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ar-a1-day11-s03",
+   "en": "الرِّحْلَةُ إِلَى دُبَيِّ السَّاعَةَ العَاشِرَةِ.",
+   "ar": "The flight to Dubai is at ten o'clock.",
+   "bytes": 26349
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ar-a1-day11-s04",
+   "en": "هَلْ تَأَخَّرَتِ الطَّائِرَةُ؟",
+   "ar": "Is the plane delayed?",
+   "bytes": 14061
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ar-a1-day11-s05",
+   "en": "حَقِيبَتِي ثَقِيلَةٌ، أَحْتَاجُ إِلَى مُسَاعَدَةٍ.",
+   "ar": "My suitcase is heavy; I need help.",
+   "bytes": 27501
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ar-a1-day11-s06",
+   "en": "أَيْنَ بَوَّابَةُ الرَّقْمِ خَمْسَةَ عَشَرَ؟",
+   "ar": "Where is gate fifteen?",
+   "bytes": 20589
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ar-a1-day11-s07",
+   "en": "أُرِيدُ مَقْعَدًا بِجَانِبِ النَّافِذَةِ.",
+   "ar": "I would like a window seat.",
+   "bytes": 20781
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ar-a1-day11-s08",
+   "en": "كَمْ سَاعَةً تَسْتَغْرِقُ الرِّحْلَةُ؟",
+   "ar": "How many hours does the flight take?",
+   "bytes": 20205
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ar-a1-day11-s09",
+   "en": "سَأَعُودُ بَعْدَ أُسْبُوعَيْنِ.",
+   "ar": "I will come back after two weeks.",
+   "bytes": 21165
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ar-a1-day11-s10",
+   "en": "رِحْلَةً سَعِيدَةً!",
+   "ar": "Have a good trip!",
+   "bytes": 14829
+  }
+ ]
+}
