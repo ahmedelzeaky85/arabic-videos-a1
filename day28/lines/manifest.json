@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ar-a1-day28-s01",
+   "en": "عِنْدِي مُقَابَلَةُ عَمَلٍ غَدًا صَبَاحًا.",
+   "ar": "I have a job interview tomorrow morning.",
+   "bytes": 24621
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ar-a1-day28-s02",
+   "en": "أَحْمِلُ سِيرَتِي الذَّاتِيَّةَ مَعِي.",
+   "ar": "I carry my CV with me.",
+   "bytes": 20781
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ar-a1-day28-s03",
+   "en": "مَا هِيَ خِبْرَتُكَ فِي هَذَا المَجَالِ؟",
+   "ar": "What is your experience in this field?",
+   "bytes": 21549
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ar-a1-day28-s04",
+   "en": "عَمِلْتُ ثَلَاثَ سَنَوَاتٍ فِي شَرِكَةٍ كَبِيرَةٍ.",
+   "ar": "I worked three years in a large company.",
+   "bytes": 30189
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ar-a1-day28-s05",
+   "en": "أَتَكَلَّمُ العَرَبِيَّةَ وَالإِنْجِلِيزِيَّةَ.",
+   "ar": "I speak Arabic and English.",
+   "bytes": 22125
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ar-a1-day28-s06",
+   "en": "لِمَاذَا تُرِيدُ هَذِهِ الوَظِيفَةَ؟",
+   "ar": "Why do you want this job?",
+   "bytes": 20205
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ar-a1-day28-s07",
+   "en": "أُحِبُّ العَمَلَ مَعَ الفَرِيقِ.",
+   "ar": "I like working with a team.",
+   "bytes": 22125
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ar-a1-day28-s08",
+   "en": "مَتَى تَسْتَطِيعُ أَنْ تَبْدَأَ؟",
+   "ar": "When can you start?",
+   "bytes": 17325
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ar-a1-day28-s09",
+   "en": "أَسْتَطِيعُ البَدْءَ مِنْ أَوَّلِ الشَّهْرِ القَادِمِ.",
+   "ar": "I can start from the beginning of next month.",
+   "bytes": 21549
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ar-a1-day28-s10",
+   "en": "شُكْرًا عَلَى وَقْتِكَ، أَنْتَظِرُ رَدَّكُمْ.",
+   "ar": "Thank you for your time; I await your reply.",
+   "bytes": 26349
+  }
+ ]
+}

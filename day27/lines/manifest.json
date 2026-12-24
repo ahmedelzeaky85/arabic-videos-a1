@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ar-a1-day27-s01",
+   "en": "أَمْشِي كُلَّ صَبَاحٍ لِمُدَّةِ ثَلَاثِينَ دَقِيقَةً.",
+   "ar": "I walk every morning for thirty minutes.",
+   "bytes": 30189
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ar-a1-day27-s02",
+   "en": "أَلْعَبُ كُرَةَ القَدَمِ مَعَ أَصْدِقَائِي.",
+   "ar": "I play football with my friends.",
+   "bytes": 24621
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ar-a1-day27-s03",
+   "en": "الرِّيَاضَةُ مُفِيدَةٌ لِلْقَلْبِ.",
+   "ar": "Sport is good for the heart.",
+   "bytes": 24045
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ar-a1-day27-s04",
+   "en": "أَشْرَبُ كَثِيرًا مِنَ المَاءِ.",
+   "ar": "I drink plenty of water.",
+   "bytes": 20589
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ar-a1-day27-s05",
+   "en": "أَنَامُ مُبَكِّرًا وَلَا أَسْتَيْقِظُ مُتَأَخِّرًا.",
+   "ar": "I sleep early and I do not wake late.",
+   "bytes": 34029
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ar-a1-day27-s06",
+   "en": "هَلْ تُحِبُّ السِّبَاحَةَ؟",
+   "ar": "Do you like swimming?",
+   "bytes": 15021
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ar-a1-day27-s07",
+   "en": "أَشْعُرُ بِالنَّشَاطِ بَعْدَ التَّمْرِينِ.",
+   "ar": "I feel energetic after exercise.",
+   "bytes": 20205
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ar-a1-day27-s08",
+   "en": "لَا أَجْلِسُ طَوِيلًا أَمَامَ الشَّاشَةِ.",
+   "ar": "I do not sit long in front of the screen.",
+   "bytes": 25389
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ar-a1-day27-s09",
+   "en": "العَقْلُ السَّلِيمُ فِي الجِسْمِ السَّلِيمِ.",
+   "ar": "A sound mind in a sound body.",
+   "bytes": 30381
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ar-a1-day27-s10",
+   "en": "نَبْدَأُ التَّمْرِينَ بَعْدَ خَمْسِ دَقَائِقَ.",
+   "ar": "We start the exercise in five minutes.",
+   "bytes": 22125
+  }
+ ]
+}

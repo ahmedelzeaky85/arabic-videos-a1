@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ar-a1-day26-s01",
+   "en": "أَطْبُخُ كُلَّ يَوْمٍ فِي البَيْتِ.",
+   "ar": "I cook every day at home.",
+   "bytes": 18861
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ar-a1-day26-s02",
+   "en": "أَحْتَاجُ إِلَى بَصَلٍ وَثُومٍ وَزَيْتٍ.",
+   "ar": "I need onion, garlic and oil.",
+   "bytes": 25005
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ar-a1-day26-s03",
+   "en": "ضَعِ المَاءَ عَلَى النَّارِ حَتَّى يَغْلِيَ.",
+   "ar": "Put the water on the fire until it boils.",
+   "bytes": 25389
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ar-a1-day26-s04",
+   "en": "أُقَطِّعُ الخُضَارَ قِطَعًا صَغِيرَةً.",
+   "ar": "I cut the vegetables into small pieces.",
+   "bytes": 24621
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ar-a1-day26-s05",
+   "en": "كَمْ مِنَ الوَقْتِ يَحْتَاجُ الأَرُزُّ؟",
+   "ar": "How much time does the rice need?",
+   "bytes": 20781
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ar-a1-day26-s06",
+   "en": "الطَّبْخَةُ جَاهِزَةٌ بَعْدَ نِصْفِ سَاعَةٍ.",
+   "ar": "The dish is ready after half an hour.",
+   "bytes": 25389
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ar-a1-day26-s07",
+   "en": "هَلْ تُحِبُّ الطَّعَامَ الحَارَّ؟",
+   "ar": "Do you like spicy food?",
+   "bytes": 17709
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ar-a1-day26-s08",
+   "en": "أُضِيفُ قَلِيلًا مِنَ المِلْحِ فَقَطْ.",
+   "ar": "I add only a little salt.",
+   "bytes": 21741
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ar-a1-day26-s09",
+   "en": "الطَّعَامُ البَيْتِيُّ أَطْيَبُ مِنْ طَعَامِ المَطَاعِمِ.",
+   "ar": "Home food is better than restaurant food.",
+   "bytes": 34029
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ar-a1-day26-s10",
+   "en": "سَأُعِدُّ لَكَ طَبَقًا خَاصًّا غَدًا.",
+   "ar": "I will prepare a special dish for you tomorrow.",
+   "bytes": 25389
+  }
+ ]
+}

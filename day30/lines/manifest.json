@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ar-a1-day30-s01",
+   "en": "السَّلَامُ عَلَيْكُمْ، أَنَا مِنْ مِصْرَ وَأَسْكُنُ فِي القَاهِرَةِ.",
+   "ar": "Peace be upon you; I am from Egypt and I live in Cairo.",
+   "bytes": 35565
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ar-a1-day30-s02",
+   "en": "أَعْمَلُ فِي شَرِكَةٍ صَغِيرَةٍ وَأَتَعَلَّمُ العَرَبِيَّةَ.",
+   "ar": "I work in a small company and I am learning Arabic.",
+   "bytes": 34221
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ar-a1-day30-s03",
+   "en": "أَسْتَيْقِظُ فِي السَّادِسَةِ وَأَذْهَبُ إِلَى العَمَلِ بِالمَتْرُو.",
+   "ar": "I wake at six and go to work by metro.",
+   "bytes": 32301
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ar-a1-day30-s04",
+   "en": "بَعْدَ العَمَلِ أَشْرَبُ شَايًا فِي المَقْهَى مَعَ أَصْدِقَائِي.",
+   "ar": "After work I drink tea at the cafe with my friends.",
+   "bytes": 34029
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ar-a1-day30-s05",
+   "en": "فِي المَسَاءِ أُشَاهِدُ دَرْسًا وَاحِدًا وَأَكْتُبُ الكَلِمَاتَ الجَدِيدَةَ.",
+   "ar": "In the evening I watch one lesson and write the new words.",
+   "bytes": 45741
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ar-a1-day30-s06",
+   "en": "يَوْمَ الجُمُعَةِ أَزُورُ أُسْرَتِي وَنَأْكُلُ مَعًا.",
+   "ar": "On Friday I visit my family and we eat together.",
+   "bytes": 38829
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ar-a1-day30-s07",
+   "en": "أُحِبُّ السَّفَرَ بِالقِطَارِ لِأَنَّهُ مُرِيحٌ.",
+   "ar": "I like travelling by train because it is comfortable.",
+   "bytes": 32301
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ar-a1-day30-s08",
+   "en": "أَتَمَنَّى أَنْ أَزُورَ تُونِسَ السَّنَةَ القَادِمَةَ.",
+   "ar": "I hope to visit Tunisia next year.",
+   "bytes": 24045
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ar-a1-day30-s09",
+   "en": "تَعَلَّمْتُ كَثِيرًا فِي ثَلَاثِينَ يَوْمًا.",
+   "ar": "I learned a lot in thirty days.",
+   "bytes": 25389
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ar-a1-day30-s10",
+   "en": "شُكْرًا لَكُمْ، إِلَى اللِّقَاءِ فِي المُسْتَوَى التَّالِي.",
+   "ar": "Thank you all; see you at the next level.",
+   "bytes": 26925
+  }
+ ]
+}

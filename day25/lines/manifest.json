@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ar-a1-day25-s01",
+   "en": "مَتَى يُغَادِرُ القِطَارُ إِلَى أَسْيُوطَ؟",
+   "ar": "When does the train to Asyut leave?",
+   "bytes": 25389
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ar-a1-day25-s02",
+   "en": "تَذْكِرَةٌ وَاحِدَةٌ إِلَى الإِسْكَنْدَرِيَّةِ، مِنْ فَضْلِكَ.",
+   "ar": "One ticket to Alexandria, please.",
+   "bytes": 30189
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ar-a1-day25-s03",
+   "en": "القِطَارُ يَصِلُ فِي العَاشِرَةِ صَبَاحًا.",
+   "ar": "The train arrives at ten in the morning.",
+   "bytes": 21741
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ar-a1-day25-s04",
+   "en": "هَلْ هَذَا المَقْعَدُ فَارِغٌ؟",
+   "ar": "Is this seat free?",
+   "bytes": 16365
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ar-a1-day25-s05",
+   "en": "الرِّحْلَةُ أَرْبَعُ سَاعَاتٍ تَقْرِيبًا.",
+   "ar": "The trip is about four hours.",
+   "bytes": 22509
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ar-a1-day25-s06",
+   "en": "أَيْنَ عَرَبَةُ الطَّعَامِ؟",
+   "ar": "Where is the dining car?",
+   "bytes": 15021
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ar-a1-day25-s07",
+   "en": "المَقْعَدُ مُرِيحٌ وَالنَّافِذَةُ كَبِيرَةٌ.",
+   "ar": "The seat is comfortable and the window is large.",
+   "bytes": 30381
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ar-a1-day25-s08",
+   "en": "هَلْ يَتَوَقَّفُ القِطَارُ فِي طَنْطَا؟",
+   "ar": "Does the train stop at Tanta?",
+   "bytes": 24429
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ar-a1-day25-s09",
+   "en": "الْمَحَطَّةُ بَعْدَ عَشْرِ دَقَائِقَ.",
+   "ar": "The station is in ten minutes.",
+   "bytes": 21165
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ar-a1-day25-s10",
+   "en": "شُكْرًا، كَانَتِ الرِّحْلَةُ مُمْتِعَةً.",
+   "ar": "Thank you, the trip was enjoyable.",
+   "bytes": 23661
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ar-a1-day29-s01",
+   "en": "غَدًا سَأَذْهَبُ إِلَى الإِسْكَنْدَرِيَّةِ.",
+   "ar": "Tomorrow I will go to Alexandria.",
+   "bytes": 20589
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ar-a1-day29-s02",
+   "en": "فِي الصَّيْفِ سَأَزُورُ عَائِلَتِي.",
+   "ar": "In summer I will visit my family.",
+   "bytes": 21165
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ar-a1-day29-s03",
+   "en": "أَتَمَنَّى أَنْ أَتَعَلَّمَ العَرَبِيَّةَ جَيِّدًا.",
+   "ar": "I hope to learn Arabic well.",
+   "bytes": 25581
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ar-a1-day29-s04",
+   "en": "سَنَتَكَلَّمُ عَرَبِيَّةً فِي العَمَلِ.",
+   "ar": "We will speak Arabic at work.",
+   "bytes": 24045
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ar-a1-day29-s05",
+   "en": "إِنْ شَاءَ اللهُ، نَلْتَقِي السَّنَةَ القَادِمَةَ.",
+   "ar": "God willing, we will meet next year.",
+   "bytes": 26349
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ar-a1-day29-s06",
+   "en": "سَأُغَيِّرُ بَيْتِي بَعْدَ شَهْرَيْنِ.",
+   "ar": "I will change my house in two months.",
+   "bytes": 23661
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ar-a1-day29-s07",
+   "en": "مَاذَا سَتَفْعَلُ بَعْدَ الِامْتِحَانِ؟",
+   "ar": "What will you do after the exam?",
+   "bytes": 21165
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ar-a1-day29-s08",
+   "en": "أُرِيدُ أَنْ أَبْدَأَ مَشْرُوعًا صَغِيرًا.",
+   "ar": "I want to start a small project.",
+   "bytes": 22509
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ar-a1-day29-s09",
+   "en": "الأَيَّامُ القَادِمَةُ سَتَكُونُ أَفْضَلَ.",
+   "ar": "The coming days will be better.",
+   "bytes": 29421
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ar-a1-day29-s10",
+   "en": "كُلُّ شَيْءٍ سَيَكُونُ عَلَى مَا نُرِيدُ.",
+   "ar": "Everything will be as we want.",
+   "bytes": 23661
+  }
+ ]
+}
