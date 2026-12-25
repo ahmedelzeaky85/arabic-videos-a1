@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-prep06-s01",
+   "en": "فَ",
+   "ar": "fā' with fatha: 'fa'.",
+   "bytes": 7149
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-prep06-s02",
+   "en": "قَ",
+   "ar": "qāf with fatha: 'qa', a k from far back in the throat.",
+   "bytes": 7149
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-prep06-s03",
+   "en": "كَ",
+   "ar": "kāf with fatha: 'ka'.",
+   "bytes": 7725
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-prep06-s04",
+   "en": "لَ",
+   "ar": "lām with fatha: 'la'.",
+   "bytes": 8109
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-prep06-s05",
+   "en": "مَ",
+   "ar": "mīm with fatha: 'ma'.",
+   "bytes": 6765
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-prep06-s06",
+   "en": "فِيلٌ",
+   "ar": "fīl: an elephant.",
+   "bytes": 11565
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-prep06-s07",
+   "en": "قَلَمٌ",
+   "ar": "qalam: a pen.",
+   "bytes": 10989
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-prep06-s08",
+   "en": "كِتَابٌ",
+   "ar": "kitāb: a book.",
+   "bytes": 12141
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-prep06-s09",
+   "en": "لَبَنٌ",
+   "ar": "laban: milk, yoghurt.",
+   "bytes": 12141
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-prep06-s10",
+   "en": "مَاءٌ",
+   "ar": "mā': water.",
+   "bytes": 10989
+  }
+ ]
+}

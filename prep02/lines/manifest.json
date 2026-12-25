@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ar-prep02-s01",
+   "en": "جَ",
+   "ar": "jīm with fatha: 'ja'.",
+   "bytes": 7725
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ar-prep02-s02",
+   "en": "جِ",
+   "ar": "jīm with kasra: 'ji'.",
+   "bytes": 8685
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ar-prep02-s03",
+   "en": "جُ",
+   "ar": "jīm with damma: 'ju'.",
+   "bytes": 6381
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ar-prep02-s04",
+   "en": "حَ",
+   "ar": "ḥā': 'ḥa', an h from deep in the throat.",
+   "bytes": 6381
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ar-prep02-s05",
+   "en": "خَ",
+   "ar": "khā': 'kha', the kh in 'loch'.",
+   "bytes": 8301
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ar-prep02-s06",
+   "en": "حَجَرٌ",
+   "ar": "ḥajar: a stone.",
+   "bytes": 11949
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ar-prep02-s07",
+   "en": "خُبْزٌ",
+   "ar": "khubz: bread.",
+   "bytes": 12909
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ar-prep02-s08",
+   "en": "جَمَلٌ",
+   "ar": "jamal: a camel.",
+   "bytes": 11949
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ar-prep02-s09",
+   "en": "خَيْرٌ",
+   "ar": "khayr: good, goodness.",
+   "bytes": 13101
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ar-prep02-s10",
+   "en": "حَلِيبٌ",
+   "ar": "ḥalīb: milk.",
+   "bytes": 14829
+  }
+ ]
+}

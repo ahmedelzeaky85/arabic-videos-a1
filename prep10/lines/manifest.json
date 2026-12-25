@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "ar-prep10-s01",
+   "en": "أَنَا مُحَمَّدٌ.",
+   "ar": "I am Muḥammad.",
+   "bytes": 15021
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "ar-prep10-s02",
+   "en": "أَنْتَ طَالِبٌ.",
+   "ar": "You are a student.",
+   "bytes": 15789
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "ar-prep10-s03",
+   "en": "هَذَا كِتَابٌ.",
+   "ar": "This is a book.",
+   "bytes": 14061
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "ar-prep10-s04",
+   "en": "هَذِهِ شَجَرَةٌ.",
+   "ar": "This is a tree.",
+   "bytes": 16941
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "ar-prep10-s05",
+   "en": "الْمَاءُ بَارِدٌ.",
+   "ar": "The water is cold.",
+   "bytes": 15981
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "ar-prep10-s06",
+   "en": "الْبَيْتُ كَبِيرٌ.",
+   "ar": "The house is big.",
+   "bytes": 14829
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "ar-prep10-s07",
+   "en": "أَنَا أَقْرَأُ.",
+   "ar": "I read.",
+   "bytes": 11949
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "ar-prep10-s08",
+   "en": "أَنْتَ تَكْتُبُ.",
+   "ar": "You write.",
+   "bytes": 11949
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "ar-prep10-s09",
+   "en": "مَا هَذَا؟",
+   "ar": "What is this?",
+   "bytes": 13485
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "ar-prep10-s10",
+   "en": "مَنْ أَنْتَ؟",
+   "ar": "Who are you?",
+   "bytes": 12141
+  }
+ ]
+}

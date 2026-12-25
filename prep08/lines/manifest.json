@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-prep08-s01",
+   "en": "بَابٌ",
+   "ar": "bāb: a door. bā' opens the word, alif stands in the middle, bā' closes it.",
+   "bytes": 10605
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-prep08-s02",
+   "en": "كَتَبَ",
+   "ar": "kataba: he wrote. kāf, tā' and bā' joined in one stroke.",
+   "bytes": 11181
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-prep08-s03",
+   "en": "مَكْتَبٌ",
+   "ar": "maktab: a desk, an office. kāf and tā' meet in the middle of the word.",
+   "bytes": 14061
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-prep08-s04",
+   "en": "بِنْتٌ",
+   "ar": "bint: a girl. bā' joins forward into nūn and tā'.",
+   "bytes": 10029
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-prep08-s05",
+   "en": "لَا",
+   "ar": "lā: no. lām joins the alif, and alif never joins the letter after it.",
+   "bytes": 7149
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-prep08-s06",
+   "en": "أَنَا",
+   "ar": "anā: I.",
+   "bytes": 8301
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-prep08-s07",
+   "en": "أَنْتَ",
+   "ar": "anta: you, said to a man.",
+   "bytes": 9069
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-prep08-s08",
+   "en": "هَذَا",
+   "ar": "hādhā: this.",
+   "bytes": 11949
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-prep08-s09",
+   "en": "هَذِهِ",
+   "ar": "hādhihi: this, with a feminine noun.",
+   "bytes": 11565
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-prep08-s10",
+   "en": "مَنْ",
+   "ar": "man: who?",
+   "bytes": 9645
+  }
+ ]
+}

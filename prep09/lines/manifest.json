@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-prep09-s01",
+   "en": "مُحَمَّدٌ",
+   "ar": "Muḥammad. The shadda doubles the m, so the letter is held twice.",
+   "bytes": 13869
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-prep09-s02",
+   "en": "أُمٌّ",
+   "ar": "umm: a mother. The shadda doubles the m at the end of the word.",
+   "bytes": 10221
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-prep09-s03",
+   "en": "بِنْتٌ",
+   "ar": "bint: a girl. The double mark on the tā' is tanwīn, an n sound at the end.",
+   "bytes": 13485
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-prep09-s04",
+   "en": "كِتَابًا",
+   "ar": "kitāban: a book, as the object of a verb. Tanwīn with fatha adds an.",
+   "bytes": 11949
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-prep09-s05",
+   "en": "كِتَابٍ",
+   "ar": "kitābin: of a book. Tanwīn with kasra adds in.",
+   "bytes": 13869
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-prep09-s06",
+   "en": "قَلَمٌ",
+   "ar": "qalamun: a pen. Tanwīn with damma adds un.",
+   "bytes": 12141
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-prep09-s07",
+   "en": "الشَّدَّة",
+   "ar": "shadda: the mark that doubles a letter.",
+   "bytes": 10221
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-prep09-s08",
+   "en": "السُّكُون",
+   "ar": "sukūn: the small circle that says a letter has no vowel.",
+   "bytes": 11949
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-prep09-s09",
+   "en": "الفَتْحَة",
+   "ar": "fatha: the small stroke above a letter, a short a.",
+   "bytes": 10605
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-prep09-s10",
+   "en": "الكَسْرَة",
+   "ar": "kasra: the small stroke below a letter, a short i.",
+   "bytes": 11565
+  }
+ ]
+}
