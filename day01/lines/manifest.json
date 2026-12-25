@@ -9,7 +9,7 @@
    "file": "day01-line001.mp3",
    "sentence_id": "ar-a1-day01-s01",
    "en": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
-   "ar": "السلام عليكم ورحمة الله",
+   "ar": "Peace be upon you, and God's mercy.",
    "bytes": 19821
   },
   {
@@ -17,7 +17,7 @@
    "file": "day01-line002.mp3",
    "sentence_id": "ar-a1-day01-s02",
    "en": "صَبَاحُ الخَيْرِ يَا أُسْتَاذُ.",
-   "ar": "صباح الخير يا أستاذ",
+   "ar": "Good morning, teacher.",
    "bytes": 18861
   },
   {
@@ -25,7 +25,7 @@
    "file": "day01-line003.mp3",
    "sentence_id": "ar-a1-day01-s03",
    "en": "كَيْفَ حَالُكَ اليَوْمَ؟",
-   "ar": "إزيك النهاردة؟",
+   "ar": "How are you today?",
    "bytes": 13869
   },
   {
@@ -33,7 +33,7 @@
    "file": "day01-line004.mp3",
    "sentence_id": "ar-a1-day01-s04",
    "en": "أَنَا بِخَيْرٍ، شُكْرًا لَكَ.",
-   "ar": "أنا كويس، شكرًا ليك",
+   "ar": "I am well, thank you.",
    "bytes": 18669
   },
   {
@@ -41,7 +41,7 @@
    "file": "day01-line005.mp3",
    "sentence_id": "ar-a1-day01-s05",
    "en": "مَا اسْمُكَ الكَرِيمُ؟",
-   "ar": "اسمك إيه؟",
+   "ar": "What is your honourable name?",
    "bytes": 13869
   },
   {
@@ -49,7 +49,7 @@
    "file": "day01-line006.mp3",
    "sentence_id": "ar-a1-day01-s06",
    "en": "اسْمِي أَحْمَد، وَأَنَا مِنْ مِصْرَ.",
-   "ar": "اسمي أحمد، وأنا من مصر",
+   "ar": "My name is Ahmed, and I am from Egypt.",
    "bytes": 25965
   },
   {
@@ -57,7 +57,7 @@
    "file": "day01-line007.mp3",
    "sentence_id": "ar-a1-day01-s07",
    "en": "مِنْ أَيْنَ أَنْتَ؟",
-   "ar": "إنت منين؟",
+   "ar": "Where are you from?",
    "bytes": 11565
   },
   {
@@ -65,7 +65,7 @@
    "file": "day01-line008.mp3",
    "sentence_id": "ar-a1-day01-s08",
    "en": "تَشَرَّفْنَا بِمَعْرِفَتِكَ.",
-   "ar": "فرصة سعيدة، اتشرفنا بيك",
+   "ar": "We are honoured to meet you.",
    "bytes": 16365
   },
   {
@@ -73,7 +73,7 @@
    "file": "day01-line009.mp3",
    "sentence_id": "ar-a1-day01-s09",
    "en": "أَهْلًا بِكَ فِي القَاهِرَةِ.",
-   "ar": "أهلًا بيك في القاهرة",
+   "ar": "Welcome to Cairo.",
    "bytes": 16365
   },
   {
@@ -81,7 +81,7 @@
    "file": "day01-line010.mp3",
    "sentence_id": "ar-a1-day01-s10",
    "en": "إِلَى اللِّقَاءِ غَدًا، مَعَ السَّلَامَةِ.",
-   "ar": "أشوفك بكرة، سلام",
+   "ar": "See you tomorrow, goodbye.",
    "bytes": 25965
   }
  ]
